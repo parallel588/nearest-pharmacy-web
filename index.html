@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#155c48" />
+    <title>Nearest Pharmacy</title>
+  </head>
+  <body>
+    <main class="app-shell">
+      <header>
+        <p class="eyebrow">Pharmacy finder</p>
+        <h1>Nearest pharmacy</h1>
+      </header>
+
+      <form id="search-form" class="search">
+        <label for="location-input">Location</label>
+        <div class="search-row">
+          <input id="location-input" name="location" autocomplete="postal-code" placeholder="Address or postcode" />
+          <button type="submit">Search</button>
+        </div>
+      </form>
+
+      <button id="use-location" class="secondary" type="button">Use my location</button>
+      <p id="status" class="status" role="status"></p>
+      <ol id="results" class="results" aria-live="polite"></ol>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
